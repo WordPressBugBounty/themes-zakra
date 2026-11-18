@@ -2,11 +2,11 @@
 
 Contributors: themegrill
 Author: ThemeGrill
-Version: 4.3.3
-Tested up to: 7.0
+Version: 4.3.4
+Tested up to: 7.1
 Requires PHP: 7.4
 Requires at least: 4.7
-Stable tag: 4.3.3
+Stable tag: 4.3.4
 
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
@@ -62,6 +62,16 @@ License: GNU GPL, Version 3, https://www.gnu.org/licenses/gpl-3.0.html
 Unless otherwise specified, all the theme files, scripts and images including the screenshot image are licensed under [GNU GPL] (http://www.gnu.org/licenses/gpl-3.0.txt), version 3 or later.
 
 == Changelog ==
+
+= Version 4.3.4 - 2026-11-18 =
+* Fix - Pages with the header cart crashed when the URL contained "wp-json/".
+* Fix - Fatal error on PHP 8 when a plugin loads the Customizer outside its normal flow.
+* Fix - Customizer body and heading typography not applied in the block editor.
+* Fix - Fatal errors on PHP 7.4 with WordPress versions older than 5.9, and on WordPress older than 4.9.8.
+* Fix - WooCommerce deprecation notice for the quantity buttons on every page.
+* Fix - Customizer color, toggle and layout settings were saved without sanitization.
+* Fix - Dashboard Latest Updates didn't list versions after 4.2.0.
+* Dev - Added the zakra_header_builder_before_main_row hook, fired before the Header Builder main row on desktop and mobile.
 
 = Version 4.3.3 - 2026-09-16 =
 * Fix - A translatable string in the Customizer used the wrong text domain, so it couldn't be translated via the theme's own language files.

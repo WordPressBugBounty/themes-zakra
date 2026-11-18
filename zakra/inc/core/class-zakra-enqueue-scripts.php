@@ -311,8 +311,8 @@ if ( ! class_exists( 'Zakra_Enqueue_Scripts' ) ) {
 		 * only styles enqueued via the former are picked up inside the iframed block editor
 		 * canvas; the latter triggers Gutenberg's "was added to the iframe incorrectly"
 		 * console warning instead. `enqueue_block_assets` also fires on the frontend, but
-		 * this stylesheet only exists to compensate for editor-canvas-only spacing, so bail
-		 * out there to avoid enqueuing it twice on the front end.
+		 * these styles only target the editor canvas, so bail out there to avoid
+		 * enqueuing them twice on the front end.
 		 *
 		 * TODO: @since.
 		 */
@@ -322,7 +322,17 @@ if ( ! class_exists( 'Zakra_Enqueue_Scripts' ) ) {
 				return;
 			}
 
+			$google_fonts_url = \Customind\Core\get_google_fonts_url_by_ids(
+				$this->get_typography_control_ids(),
+				get_theme_mod( 'zakra_load_google_fonts_locally', false )
+			);
+
+			if ( $google_fonts_url ) {
+				wp_enqueue_style( 'zakra_google_fonts', $google_fonts_url, array(), ZAKRA_THEME_VERSION, 'all' );
+			}
+
 			wp_enqueue_style( 'zakra-block-editor-styles', ZAKRA_PARENT_URI . '/style-editor-block.css', array(), ZAKRA_THEME_VERSION );
+			wp_add_inline_style( 'zakra-block-editor-styles', Zakra_Dynamic_CSS::get_content_typography_css( '.editor-styles-wrapper' ) );
 		}
 
 		public function zakra_inline_customizer_css() {

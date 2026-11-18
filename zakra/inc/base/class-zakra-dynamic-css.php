@@ -310,394 +310,7 @@ if ( ! class_exists( 'Zakra_Dynamic_CSS' ) ) {
 			$inside_container_background         = get_theme_mod( 'zakra_inside_container_background', $inside_container_background_default );
 			$parse_css                           .= zakra_parse_background_css( $inside_container_background_default, $inside_container_background, '.zak-content' );
 
-			$body_typography_default = array(
-				'font-family'    => 'inherit',
-				'font-weight'    => '400',
-				'font-size'      => array(
-					'desktop' => array(
-						'size' => '15',
-						'unit' => 'px',
-					),
-					'tablet'  => array(
-						'size' => '',
-						'unit' => '',
-					),
-					'mobile'  => array(
-						'size' => '',
-						'unit' => '',
-					),
-				),
-				'line-height'    => array(
-					'desktop' => array(
-						'size' => '1.8',
-						'unit' => '-',
-					),
-					'tablet'  => array(
-						'size' => '',
-						'unit' => '',
-					),
-					'mobile'  => array(
-						'size' => '',
-						'unit' => '',
-					),
-				),
-				'font-style'     => 'normal',
-				'text-transform' => 'none',
-			);
-
-			$body_typography = get_theme_mod( 'zakra_body_typography', $body_typography_default );
-
-			$parse_css .= zakra_parse_typography_css(
-				$body_typography_default,
-				$body_typography,
-				'body',
-				array(
-					'tablet' => 768,
-					'mobile' => 600,
-				)
-			);
-
-			$heading_typography_default = apply_filters(
-				'zakra_heading_typography_filter',
-				array(
-					'font-family'    => 'inherit',
-					'font-weight'    => '400',
-					'line-height'    => array(
-						'desktop' => array(
-							'size' => '1.3',
-							'unit' => '-',
-						),
-						'tablet'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-						'mobile'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-					),
-					'font-style'     => 'normal',
-					'text-transform' => 'none',
-				)
-			);
-
-			$heading_typography = get_theme_mod( 'zakra_heading_typography', $heading_typography_default );
-
-			$parse_css .= zakra_parse_typography_css(
-				$heading_typography_default,
-				$heading_typography,
-				'h1, h2, h3, h4, h5, h6',
-				array(
-					'tablet' => 768,
-					'mobile' => 600,
-				)
-			);
-
-			$h1_typography_default = apply_filters(
-				'zakra_h1_typography_filter',
-				array(
-					'font-family'    => 'inherit',
-					'font-weight'    => '500',
-					'subsets'        => array( 'latin' ),
-					'font-size'      => array(
-						'desktop' => array(
-							'size' => '2.5',
-							'unit' => 'rem',
-						),
-						'tablet'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-						'mobile'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-					),
-					'line-height'    => array(
-						'desktop' => array(
-							'size' => '1.3',
-							'unit' => '-',
-						),
-						'tablet'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-						'mobile'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-					),
-					'font-style'     => 'normal',
-					'text-transform' => 'none',
-				)
-			);
-
-			$h1_typography = get_theme_mod( 'zakra_h1_typography', $h1_typography_default );
-
-			$parse_css .= zakra_parse_typography_css(
-				$h1_typography_default,
-				$h1_typography,
-				'h1',
-				array(
-					'tablet' => 768,
-					'mobile' => 600,
-				)
-			);
-
-			$h2_typography_default = apply_filters(
-				'zakra_h2_typography_filter',
-				array(
-					'font-family'    => 'inherit',
-					'font-weight'    => '500',
-					'subsets'        => array( 'latin' ),
-					'font-size'      => array(
-						'desktop' => array(
-							'size' => '2.5',
-							'unit' => 'rem',
-						),
-						'tablet'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-						'mobile'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-					),
-					'line-height'    => array(
-						'desktop' => array(
-							'size' => '1.3',
-							'unit' => '-',
-						),
-						'tablet'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-						'mobile'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-					),
-					'font-style'     => 'normal',
-					'text-transform' => 'none',
-				)
-			);
-
-			$h2_typography = get_theme_mod( 'zakra_h2_typography', $h2_typography_default );
-
-			$parse_css .= zakra_parse_typography_css(
-				$h2_typography_default,
-				$h2_typography,
-				'h2',
-				array(
-					'tablet' => 768,
-					'mobile' => 600,
-				)
-			);
-
-			$h3_typography_default = apply_filters(
-				'zakra_h3_typography_filter',
-				array(
-					'font-family'    => 'inherit',
-					'font-weight'    => '500',
-					'subsets'        => array( 'latin' ),
-					'font-size'      => array(
-						'desktop' => array(
-							'size' => '2',
-							'unit' => 'rem',
-						),
-						'tablet'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-						'mobile'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-					),
-					'line-height'    => array(
-						'desktop' => array(
-							'size' => '1.3',
-							'unit' => '-',
-						),
-						'tablet'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-						'mobile'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-					),
-					'font-style'     => 'normal',
-					'text-transform' => 'none',
-				)
-			);
-
-			$h3_typography = get_theme_mod( 'zakra_h3_typography', $h3_typography_default );
-
-			$parse_css .= zakra_parse_typography_css(
-				$h3_typography_default,
-				$h3_typography,
-				'h3',
-				array(
-					'tablet' => 768,
-					'mobile' => 600,
-				)
-			);
-
-			$h4_typography_default = apply_filters(
-				'zakra_h4_typography_filter',
-				array(
-					'font-family'    => 'inherit',
-					'font-weight'    => '500',
-					'subsets'        => array( 'latin' ),
-					'font-size'      => array(
-						'desktop' => array(
-							'size' => '1.75',
-							'unit' => 'rem',
-						),
-						'tablet'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-						'mobile'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-					),
-					'line-height'    => array(
-						'desktop' => array(
-							'size' => '1.3',
-							'unit' => '-',
-						),
-						'tablet'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-						'mobile'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-					),
-					'font-style'     => 'normal',
-					'text-transform' => 'none',
-				)
-			);
-
-			$h4_typography = get_theme_mod( 'zakra_h4_typography', $h4_typography_default );
-
-			$parse_css .= zakra_parse_typography_css(
-				$h4_typography_default,
-				$h4_typography,
-				'h4',
-				array(
-					'tablet' => 768,
-					'mobile' => 600,
-				)
-			);
-
-			$h5_typography_default = apply_filters(
-				'zakra_h5_typography_filter',
-				array(
-					'font-family'    => 'inherit',
-					'font-weight'    => '500',
-					'subsets'        => array( 'latin' ),
-					'font-size'      => array(
-						'desktop' => array(
-							'size' => '1.313',
-							'unit' => 'rem',
-						),
-						'tablet'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-						'mobile'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-					),
-					'line-height'    => array(
-						'desktop' => array(
-							'size' => '1.3',
-							'unit' => '-',
-						),
-						'tablet'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-						'mobile'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-					),
-					'font-style'     => 'normal',
-					'text-transform' => 'none',
-				)
-			);
-
-			$h5_typography = get_theme_mod( 'zakra_h5_typography', $h5_typography_default );
-
-			$parse_css .= zakra_parse_typography_css(
-				$h5_typography_default,
-				$h5_typography,
-				'h5',
-				array(
-					'tablet' => 768,
-					'mobile' => 600,
-				)
-			);
-
-			$h6_typography_default = apply_filters(
-				'zakra_h6_typography_filter',
-				array(
-					'font-family'    => 'inherit',
-					'font-weight'    => '500',
-					'subsets'        => array( 'latin' ),
-					'font-size'      => array(
-						'desktop' => array(
-							'size' => '1.125',
-							'unit' => 'rem',
-						),
-						'tablet'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-						'mobile'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-					),
-					'line-height'    => array(
-						'desktop' => array(
-							'size' => '1.3',
-							'unit' => '-',
-						),
-						'tablet'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-						'mobile'  => array(
-							'size' => '',
-							'unit' => '',
-						),
-					),
-					'font-style'     => 'normal',
-					'text-transform' => 'none',
-				)
-			);
-
-			$h6_typography = get_theme_mod( 'zakra_h6_typography', $h6_typography_default );
-
-			$parse_css .= zakra_parse_typography_css(
-				$h6_typography_default,
-				$h6_typography,
-				'h6',
-				array(
-					'tablet' => 768,
-					'mobile' => 600,
-				)
-			);
+			$parse_css .= self::get_content_typography_css();
 
 			// Button padding.
 			$button_padding_default = array(
@@ -1923,6 +1536,421 @@ if ( ! class_exists( 'Zakra_Dynamic_CSS' ) ) {
 			$parse_css .= $dynamic_css;
 
 			return apply_filters( 'zakra_theme_dynamic_css', $parse_css );
+		}
+
+		/**
+		 * Returns the body and heading typography CSS.
+		 *
+		 * @since 4.3.4
+		 *
+		 * @param string $scope Optional selector to scope the rules to, e.g. the block editor wrapper.
+		 * @return string Generated CSS.
+		 */
+		public static function get_content_typography_css( $scope = '' ) {
+
+			$parse_css         = '';
+			$body_selector     = 'body';
+			$heading_selectors = array();
+
+			// The editor stylesheet sets a font on direct children, so they need targeting too.
+			if ( $scope ) {
+				$body_selector = $scope . ', ' . $scope . ' > *';
+			}
+
+			foreach ( array( 'h1', 'h2', 'h3', 'h4', 'h5', 'h6' ) as $heading ) {
+				$heading_selectors[ $heading ] = ltrim( $scope . ' ' . $heading );
+			}
+
+			$body_typography_default = array(
+				'font-family'    => 'inherit',
+				'font-weight'    => '400',
+				'font-size'      => array(
+					'desktop' => array(
+						'size' => '15',
+						'unit' => 'px',
+					),
+					'tablet'  => array(
+						'size' => '',
+						'unit' => '',
+					),
+					'mobile'  => array(
+						'size' => '',
+						'unit' => '',
+					),
+				),
+				'line-height'    => array(
+					'desktop' => array(
+						'size' => '1.8',
+						'unit' => '-',
+					),
+					'tablet'  => array(
+						'size' => '',
+						'unit' => '',
+					),
+					'mobile'  => array(
+						'size' => '',
+						'unit' => '',
+					),
+				),
+				'font-style'     => 'normal',
+				'text-transform' => 'none',
+			);
+
+			$body_typography = get_theme_mod( 'zakra_body_typography', $body_typography_default );
+
+			$parse_css .= zakra_parse_typography_css(
+				$body_typography_default,
+				$body_typography,
+				$body_selector,
+				array(
+					'tablet' => 768,
+					'mobile' => 600,
+				)
+			);
+
+			$heading_typography_default = apply_filters(
+				'zakra_heading_typography_filter',
+				array(
+					'font-family'    => 'inherit',
+					'font-weight'    => '400',
+					'line-height'    => array(
+						'desktop' => array(
+							'size' => '1.3',
+							'unit' => '-',
+						),
+						'tablet'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+						'mobile'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+					),
+					'font-style'     => 'normal',
+					'text-transform' => 'none',
+				)
+			);
+
+			$heading_typography = get_theme_mod( 'zakra_heading_typography', $heading_typography_default );
+
+			$parse_css .= zakra_parse_typography_css(
+				$heading_typography_default,
+				$heading_typography,
+				implode( ', ', $heading_selectors ),
+				array(
+					'tablet' => 768,
+					'mobile' => 600,
+				)
+			);
+
+			$h1_typography_default = apply_filters(
+				'zakra_h1_typography_filter',
+				array(
+					'font-family'    => 'inherit',
+					'font-weight'    => '500',
+					'subsets'        => array( 'latin' ),
+					'font-size'      => array(
+						'desktop' => array(
+							'size' => '2.5',
+							'unit' => 'rem',
+						),
+						'tablet'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+						'mobile'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+					),
+					'line-height'    => array(
+						'desktop' => array(
+							'size' => '1.3',
+							'unit' => '-',
+						),
+						'tablet'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+						'mobile'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+					),
+					'font-style'     => 'normal',
+					'text-transform' => 'none',
+				)
+			);
+
+			$h1_typography = get_theme_mod( 'zakra_h1_typography', $h1_typography_default );
+
+			$parse_css .= zakra_parse_typography_css(
+				$h1_typography_default,
+				$h1_typography,
+				$heading_selectors['h1'],
+				array(
+					'tablet' => 768,
+					'mobile' => 600,
+				)
+			);
+
+			$h2_typography_default = apply_filters(
+				'zakra_h2_typography_filter',
+				array(
+					'font-family'    => 'inherit',
+					'font-weight'    => '500',
+					'subsets'        => array( 'latin' ),
+					'font-size'      => array(
+						'desktop' => array(
+							'size' => '2.5',
+							'unit' => 'rem',
+						),
+						'tablet'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+						'mobile'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+					),
+					'line-height'    => array(
+						'desktop' => array(
+							'size' => '1.3',
+							'unit' => '-',
+						),
+						'tablet'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+						'mobile'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+					),
+					'font-style'     => 'normal',
+					'text-transform' => 'none',
+				)
+			);
+
+			$h2_typography = get_theme_mod( 'zakra_h2_typography', $h2_typography_default );
+
+			$parse_css .= zakra_parse_typography_css(
+				$h2_typography_default,
+				$h2_typography,
+				$heading_selectors['h2'],
+				array(
+					'tablet' => 768,
+					'mobile' => 600,
+				)
+			);
+
+			$h3_typography_default = apply_filters(
+				'zakra_h3_typography_filter',
+				array(
+					'font-family'    => 'inherit',
+					'font-weight'    => '500',
+					'subsets'        => array( 'latin' ),
+					'font-size'      => array(
+						'desktop' => array(
+							'size' => '2',
+							'unit' => 'rem',
+						),
+						'tablet'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+						'mobile'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+					),
+					'line-height'    => array(
+						'desktop' => array(
+							'size' => '1.3',
+							'unit' => '-',
+						),
+						'tablet'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+						'mobile'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+					),
+					'font-style'     => 'normal',
+					'text-transform' => 'none',
+				)
+			);
+
+			$h3_typography = get_theme_mod( 'zakra_h3_typography', $h3_typography_default );
+
+			$parse_css .= zakra_parse_typography_css(
+				$h3_typography_default,
+				$h3_typography,
+				$heading_selectors['h3'],
+				array(
+					'tablet' => 768,
+					'mobile' => 600,
+				)
+			);
+
+			$h4_typography_default = apply_filters(
+				'zakra_h4_typography_filter',
+				array(
+					'font-family'    => 'inherit',
+					'font-weight'    => '500',
+					'subsets'        => array( 'latin' ),
+					'font-size'      => array(
+						'desktop' => array(
+							'size' => '1.75',
+							'unit' => 'rem',
+						),
+						'tablet'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+						'mobile'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+					),
+					'line-height'    => array(
+						'desktop' => array(
+							'size' => '1.3',
+							'unit' => '-',
+						),
+						'tablet'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+						'mobile'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+					),
+					'font-style'     => 'normal',
+					'text-transform' => 'none',
+				)
+			);
+
+			$h4_typography = get_theme_mod( 'zakra_h4_typography', $h4_typography_default );
+
+			$parse_css .= zakra_parse_typography_css(
+				$h4_typography_default,
+				$h4_typography,
+				$heading_selectors['h4'],
+				array(
+					'tablet' => 768,
+					'mobile' => 600,
+				)
+			);
+
+			$h5_typography_default = apply_filters(
+				'zakra_h5_typography_filter',
+				array(
+					'font-family'    => 'inherit',
+					'font-weight'    => '500',
+					'subsets'        => array( 'latin' ),
+					'font-size'      => array(
+						'desktop' => array(
+							'size' => '1.313',
+							'unit' => 'rem',
+						),
+						'tablet'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+						'mobile'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+					),
+					'line-height'    => array(
+						'desktop' => array(
+							'size' => '1.3',
+							'unit' => '-',
+						),
+						'tablet'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+						'mobile'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+					),
+					'font-style'     => 'normal',
+					'text-transform' => 'none',
+				)
+			);
+
+			$h5_typography = get_theme_mod( 'zakra_h5_typography', $h5_typography_default );
+
+			$parse_css .= zakra_parse_typography_css(
+				$h5_typography_default,
+				$h5_typography,
+				$heading_selectors['h5'],
+				array(
+					'tablet' => 768,
+					'mobile' => 600,
+				)
+			);
+
+			$h6_typography_default = apply_filters(
+				'zakra_h6_typography_filter',
+				array(
+					'font-family'    => 'inherit',
+					'font-weight'    => '500',
+					'subsets'        => array( 'latin' ),
+					'font-size'      => array(
+						'desktop' => array(
+							'size' => '1.125',
+							'unit' => 'rem',
+						),
+						'tablet'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+						'mobile'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+					),
+					'line-height'    => array(
+						'desktop' => array(
+							'size' => '1.3',
+							'unit' => '-',
+						),
+						'tablet'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+						'mobile'  => array(
+							'size' => '',
+							'unit' => '',
+						),
+					),
+					'font-style'     => 'normal',
+					'text-transform' => 'none',
+				)
+			);
+
+			$h6_typography = get_theme_mod( 'zakra_h6_typography', $h6_typography_default );
+
+			$parse_css .= zakra_parse_typography_css(
+				$h6_typography_default,
+				$h6_typography,
+				$heading_selectors['h6'],
+				array(
+					'tablet' => 768,
+					'mobile' => 600,
+				)
+			);
+
+			return $parse_css;
 		}
 
 		/**

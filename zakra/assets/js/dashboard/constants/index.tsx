@@ -1,6 +1,8 @@
 import { __ } from '@wordpress/i18n';
 import colormag_img from '../../../../inc/admin/images/colormag.webp';
+import easy_mcp_ai_img from '../../../../inc/admin/images/easy-mcp-ai.webp';
 import evf_img from '../../../../inc/admin/images/evf.webp';
+import magazine_blocks_img from '../../../../inc/admin/images/magazine-blocks.webp';
 import masteriyo_img from '../../../../inc/admin/images/masteriyo.webp';
 import ur_img from '../../../../inc/admin/images/ur.webp';
 import zakra_img from '../../../../inc/admin/images/zakra.webp';
@@ -8,6 +10,7 @@ import {
 	Blog,
 	Colors,
 	crossMark,
+	easyMcpAi,
 	everestForm,
 	footerColumn,
 	magazineBlocks,
@@ -402,12 +405,27 @@ export const PLUGINS = [
 			'zakra',
 		),
 		type: 'plugin',
-		image: masteriyo_img,
+		image: magazine_blocks_img,
 		learn_more: 'https://wpblockart.com/magazine-blocks/',
 		live_demo: 'https://themegrilldemos.com/colormag/',
 		website: 'https://wpblockart.com/magazine-blocks/',
 		shortDescription: __('Page Builder Plugin', 'zakra'),
 		logo: magazineBlocks,
+	},
+	{
+		label: 'Easy MCP AI',
+		slug: 'easy-mcp-ai/easy-mcp-ai.php',
+		description: __(
+			'Connect Claude, ChatGPT, and other AI assistants to your WordPress site. Manage content, settings, and more just by chatting with AI.',
+			'zakra',
+		),
+		type: 'plugin',
+		image: easy_mcp_ai_img,
+		learn_more: 'https://easymcpai.com/',
+		live_demo: '',
+		website: 'https://easymcpai.com/',
+		shortDescription: __('AI Assistant Plugin', 'zakra'),
+		logo: easyMcpAi,
 	},
 ];
 

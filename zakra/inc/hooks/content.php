@@ -66,7 +66,7 @@ if ( ! function_exists( 'zakra_repair_active_plugins_option' ) ) :
 	 * @return mixed Unmodified $result - this only repairs option state as a side effect.
 	 */
 	function zakra_repair_active_plugins_option( $result, $server, $request ) {
-		if ( ! str_starts_with( $request->get_route(), '/wp/v2/plugins' ) ) {
+		if ( 0 !== strpos( $request->get_route(), '/wp/v2/plugins' ) ) {
 			return $result;
 		}
 

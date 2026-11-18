@@ -27,7 +27,13 @@ class Sanitization {
 	 */
 	public static function sanitize_radio( $value, $setting ) {
 		$value   = sanitize_text_field( $value );
-		$choices = $setting->manager->get_control( $setting->id )->choices;
+		$control = $setting->manager->get_control( $setting->id );
+
+		if ( ! $control ) {
+			return $value;
+		}
+
+		$choices = $control->choices;
 
 		if ( is_numeric( $value ) ) {
 			$value = (int) $value;
@@ -68,6 +74,25 @@ class Sanitization {
 			default:
 				return '';
 		}
+	}
+
+	/**
+	 * Sanitize a color setting value.
+	 *
+	 * @param mixed $value Value from customizer.
+	 * @return string|null Sanitized color, '' when cleared, null when invalid.
+	 */
+	public static function sanitize_color_setting( $value ) {
+		if ( ! is_string( $value ) || '' === $value ) {
+			return '';
+		}
+
+		if ( preg_match( '/^[a-zA-Z]+$/', $value ) ) {
+			return $value;
+		}
+
+		// Keep the original string so a valid value is saved exactly as entered.
+		return '' === self::sanitize_color( $value ) ? null : $value;
 	}
 
 	/**
@@ -211,8 +236,8 @@ class Sanitization {
 	 * @param \WP_Customize_Setting $setting
 	 * @return string
 	 */
-	public function sanitize_int( $value, $setting ) {
-		return is_numeric( $value ) ? floatval( $value ) : $setting->default;
+	public static function sanitize_int( $value, $setting ) {
+		return is_numeric( $value ) ? $value + 0 : $setting->default;
 	}
 
 	/**
@@ -223,12 +248,13 @@ class Sanitization {
 	 */
 	public static function get_sanitization_callback( $control ) {
 		$sanitization_callbacks = [
-			'customind-text'              => [ __CLASS__, '::sanitize_input' ],
-			'customind-checkbox'          => [ __CLASS__, '::sanitize_checkbox' ],
-			'customind-toggle'            => [ __CLASS__, '::sanitize_checkbox' ],
-			'customind-color'             => [ __CLASS__, '::sanitize_color' ],
-			'customind-radio'             => [ __CLASS__, '::sanitize_radio' ],
-			'customind-radio-image'       => [ __CLASS__, '::sanitize_radio' ],
+			// Link fields use this type too, and sanitize_text_field() would strip their %-encoded characters.
+			'customind-text'              => null,
+			'customind-checkbox'          => [ __CLASS__, 'sanitize_checkbox' ],
+			'customind-toggle'            => [ __CLASS__, 'sanitize_checkbox' ],
+			'customind-color'             => [ __CLASS__, 'sanitize_color_setting' ],
+			'customind-radio'             => [ __CLASS__, 'sanitize_radio' ],
+			'customind-radio-image'       => [ __CLASS__, 'sanitize_radio' ],
 			'customind-editor'            => 'wp_kses_post',
 			'customind-fontawesome'       => 'sanitize_text_field',
 			'customind-select'            => 'sanitize_text_field',
@@ -278,7 +304,7 @@ class Sanitization {
 	 * @param mixed $input
 	 * @return boolean
 	 */
-	public function sanitize_checkbox( $input ) {
+	public static function sanitize_checkbox( $input ) {
 		return 1 === $input || '1' === $input || true === (bool) $input;
 	}
 }

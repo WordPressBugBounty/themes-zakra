@@ -26,8 +26,8 @@ $current_layout = zakra_get_current_layout();
 
 if (
 	'zak-site-layout--no_sidebar' === zakra_get_current_sidebar_layout() ||
-	str_contains( $current_layout, 'zak-site-layout--centered' ) ||
-	str_contains( $current_layout, 'zak-site-layout--stretched' )
+	false !== strpos( $current_layout, 'zak-site-layout--centered' ) ||
+	false !== strpos( $current_layout, 'zak-site-layout--stretched' )
 ) {
 	return '';
 }

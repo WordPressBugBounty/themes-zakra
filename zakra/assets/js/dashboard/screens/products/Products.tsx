@@ -8,7 +8,7 @@ const Products: React.FC = () => {
 		<>
 			<div>
 				<h1>{__('Theme', 'zakra')}</h1>
-				<div className="grid lg:grid-cols-3 gap-4">
+				<div className="grid lg:grid-cols-4 gap-4">
 					{THEME_PRODUCTS.map((theme_products) => (
 						<div className="rounded border border-solid border-[#F4F4F4] bg-[#FFFFFF]">
 							<img
@@ -18,7 +18,7 @@ const Products: React.FC = () => {
 							/>
 							<div className="my-5 mx-4">
 								<h3 className="mb-2">{theme_products.title}</h3>
-								<p className="text-[#6B6B6B] text-sm mb-5 leading-8">
+								<p className="text-[#6B6B6B] text-sm mb-2 leading-7">
 									{theme_products.desc}
 								</p>
 							</div>
@@ -46,7 +46,7 @@ const Products: React.FC = () => {
 			</div>
 			<div className="mt-[24px]">
 				<h1>{__('Plugins', 'zakra')}</h1>
-				<div className="grid lg:grid-cols-3 gap-6">
+				<div className="grid lg:grid-cols-4 gap-6">
 					<UsefulPlugins />
 				</div>
 			</div>

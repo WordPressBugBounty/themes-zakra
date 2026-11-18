@@ -98,9 +98,9 @@ if ( ! class_exists( 'Zakra_Customizer' ) ) :
 		 */
 		public function modify_widgets_section_state( bool $active, $section ): bool {
 			if (
-				str_contains( $section->id, 'footer-sidebar-' ) ||
-				str_contains( $section->id, 'footer-bar-col-' ) ||
-				str_contains( $section->id, 'top-bar-col-' )
+				false !== strpos( $section->id, 'footer-sidebar-' ) ||
+				false !== strpos( $section->id, 'footer-bar-col-' ) ||
+				false !== strpos( $section->id, 'top-bar-col-' )
 			) {
 				$active = true;
 			}

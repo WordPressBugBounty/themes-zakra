@@ -3,7 +3,7 @@
         'name' => 'root/zakra',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => 'b2e61de079b85264c591cde450d44bea3730f3ac',
+        'reference' => '9f7568c9b025c16c25b5473af7739a772a8a9c67',
         'type' => 'theme',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'root/zakra' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => 'b2e61de079b85264c591cde450d44bea3730f3ac',
+            'reference' => '9f7568c9b025c16c25b5473af7739a772a8a9c67',
             'type' => 'theme',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

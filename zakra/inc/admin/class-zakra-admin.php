@@ -110,6 +110,7 @@ class Zakra_Admin {
 			'user-registration/user-registration.php',
 			'learning-management-system/lms.php',
 			'magazine-blocks/magazine-blocks.php',
+			'easy-mcp-ai/easy-mcp-ai.php',
 			'themegrill-demo-importer/themegrill-demo-importer.php',
 		);
 

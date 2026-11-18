@@ -58,6 +58,11 @@ class Zakra_Meta_Box {
 	}
 	private function is_classic_editor_active() {
 
+		// register_post_meta() only exists from WordPress 4.9.8.
+		if ( ! function_exists( 'register_post_meta' ) ) {
+			return true;
+		}
+
 		include_once ABSPATH . 'wp-admin/includes/plugin.php';
 		if ( is_plugin_active( 'classic-editor/classic-editor.php' ) ) {
 			return true;

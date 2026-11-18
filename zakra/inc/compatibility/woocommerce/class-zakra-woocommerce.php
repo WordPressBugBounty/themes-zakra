@@ -26,7 +26,7 @@ if ( ! class_exists( 'Zakra_WooCommerce' ) ) {
 
 			add_action( 'woocommerce_before_quantity_input_field', array( $this, 'product_quantity_minus_button' ) );
 			add_action( 'woocommerce_after_quantity_input_field', array( $this, 'product_quantity_plus_button' ) );
-			add_action( 'wp_footer', array( $this, 'product_quantity' ) );
+			add_action( 'wp_enqueue_scripts', array( $this, 'product_quantity' ) );
 
 			// Remove WC wrappers.
 			remove_action( 'woocommerce_before_main_content', 'woocommerce_output_content_wrapper', 10 );
@@ -114,8 +114,9 @@ if ( ! class_exists( 'Zakra_WooCommerce' ) ) {
 
 		public function product_quantity() {
 
-			wc_enqueue_js(
-				"
+			wp_add_inline_script(
+				'jquery',
+				"jQuery( function( $ ) {
       $(document).on( 'click', '.zak-qty-plus, .zak-qty-minus', function() {
 
          var qty = $( this ).parent( '.quantity' ).find( '.qty' );
@@ -144,8 +145,7 @@ if ( ! class_exists( 'Zakra_WooCommerce' ) ) {
          }
 
       });
-
-   "
+} );"
 			);
 		}
 
@@ -220,7 +220,7 @@ if ( ! class_exists( 'Zakra_WooCommerce' ) ) {
 			$item_count_text = sprintf(
 				/* translators: number of items in the mini cart. */
 				'%d',
-				WC()->cart->get_cart_contents_count()
+				WC()->cart ? WC()->cart->get_cart_contents_count() : 0
 			);
 			$output .= apply_filters( 'zakra_woocommerce_cart_icon', '<svg class="zak-icon zakra-icon--cart" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 24 24"><path d="M18.5 22c-1 0-1.8-.8-1.8-1.8s.8-1.8 1.8-1.8 1.8.8 1.8 1.8-.8 1.8-1.8 1.8zm0-2c-.2 0-.2 0-.2.2s0 .2.2.2.2 0 .2-.2 0-.2-.2-.2zm-8.9 2c-1 0-1.8-.8-1.8-1.8s.8-1.8 1.8-1.8 1.8.8 1.8 1.8-.8 1.8-1.8 1.8zm0-2c-.2 0-.2 0-.2.2s0 .2.2.2.2 0 .2-.2 0-.2-.2-.2zm8.4-2.9h-7.9c-1.3 0-2.4-.9-2.6-2.2L6.1 8.2v-.1L5.4 4H3c-.6 0-1-.4-1-1s.4-1 1-1h3.3c.5 0 .9.4 1 .8L8 7h12.9c.3 0 .6.1.8.4.2.2.3.5.2.8L20.6 15c-.3 1.3-1.3 2.1-2.6 2.1zM8.3 9l1.2 5.6c.1.4.4.5.6.5H18c.1 0 .5 0 .6-.5L19.7 9H8.3z"/></svg>' );
 			$output .= '<span class="count">' . esc_html( $item_count_text ) . '</span>';

@@ -10,20 +10,32 @@
  */
 
 // Settings.
-$wp_customize->get_setting( 'blogname' )->transport        = 'postMessage';
-$wp_customize->get_setting( 'blogdescription' )->transport = 'postMessage';
+foreach ( array( 'blogname', 'blogdescription' ) as $zakra_setting_id ) {
+	$zakra_setting = $wp_customize->get_setting( $zakra_setting_id );
+
+	if ( $zakra_setting ) {
+		$zakra_setting->transport = 'postMessage';
+	}
+}
 
 if ( get_theme_mod( 'zakra_enable_builder', false ) || zakra_maybe_enable_builder() ) {
-	$wp_customize->get_control( 'blogname' )->section         = 'zakra_header_builder_logo';
-	$wp_customize->get_control( 'blogname' )->priority        = 4;
-	$wp_customize->get_control( 'blogdescription' )->section  = 'zakra_header_builder_logo';
-	$wp_customize->get_control( 'blogdescription' )->priority = 5;
-	//  $wp_customize->get_control( 'site_icon' )->section        = 'zakra_header_builder_logo';
-	$wp_customize->get_control( 'site_icon' )->priority = 6;
+	$zakra_control_overrides = array(
+		'blogname'        => array(
+			'section'  => 'zakra_header_builder_logo',
+			'priority' => 4,
+		),
+		'blogdescription' => array(
+			'section'  => 'zakra_header_builder_logo',
+			'priority' => 5,
+		),
+		'site_icon'       => array( 'priority' => 6 ),
+	);
 } else {
-	$wp_customize->get_control( 'site_icon' )->priority       = 5;
-	$wp_customize->get_control( 'blogname' )->priority        = 6;
-	$wp_customize->get_control( 'blogdescription' )->priority = 7;
+	$zakra_control_overrides = array(
+		'site_icon'       => array( 'priority' => 5 ),
+		'blogname'        => array( 'priority' => 6 ),
+		'blogdescription' => array( 'priority' => 7 ),
+	);
 }
 
 
@@ -66,9 +78,21 @@ if ( isset( $wp_customize->selective_refresh ) ) {
 }
 
 // Header Media.
-$wp_customize->get_control( 'header_image' )->priority       = 6;
-$wp_customize->get_control( 'header_video' )->priority       = 7;
-$wp_customize->get_control( 'external_header_video' )->label = esc_html__( 'Header Video URL', 'zakra' );
+$zakra_control_overrides['header_image']          = array( 'priority' => 6 );
+$zakra_control_overrides['header_video']          = array( 'priority' => 7 );
+$zakra_control_overrides['external_header_video'] = array( 'label' => esc_html__( 'Header Video URL', 'zakra' ) );
+
+foreach ( $zakra_control_overrides as $zakra_control_id => $zakra_control_props ) {
+	$zakra_control = $wp_customize->get_control( $zakra_control_id );
+
+	if ( ! $zakra_control ) {
+		continue;
+	}
+
+	foreach ( $zakra_control_props as $zakra_prop => $zakra_value ) {
+		$zakra_control->$zakra_prop = $zakra_value;
+	}
+}
 
 // Modify WooCommerce default section priorities.
 if ( class_exists( 'WooCommerce' ) ) {

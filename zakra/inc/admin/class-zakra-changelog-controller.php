@@ -170,8 +170,7 @@ class Zakra_Changelog_Controller extends \WP_REST_Controller {
 			return $raw_changelog;
 		}
 
-		$entries = preg_split( '/(?=\=\s\d+\.\d+\.\d+|\Z)/', $raw_changelog, -1, PREG_SPLIT_NO_EMPTY );
-		array_shift( $entries );
+		$entries = preg_split( '/(?=^=\s*(?:Version\s+)?\d+\.\d+)/m', $raw_changelog, -1, PREG_SPLIT_NO_EMPTY );
 
 		$parsed_changelog = array();
 
@@ -179,9 +178,9 @@ class Zakra_Changelog_Controller extends \WP_REST_Controller {
 			$date    = null;
 			$version = null;
 
-			if ( preg_match( '/^= (\d+(\.\d+)+) - (\d+-\d+-\d+) =/m', $entry, $matches ) ) {
+			if ( preg_match( '/^=\s*(?:Version\s+)?(\d+(?:\.\d+)+)\s*-\s*(\d+-\d+-\d+)\s*=/m', $entry, $matches ) ) {
 				$version = $matches[1] ?? null;
-				$date    = $matches[3] ?? null;
+				$date    = $matches[2] ?? null;
 			}
 
 			$changes_arr = array();

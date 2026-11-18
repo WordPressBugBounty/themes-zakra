@@ -38,7 +38,7 @@ export const Plugin: React.FC<{
 					<img className="w-full" src={plugin.image} alt={plugin.label} />
 					<div className="my-5 mx-4">
 						<h3 className="mb-2">{plugin.label}</h3>
-						<p className="text-[#6B6B6B] text-sm mb-5 leading-8">
+						<p className="text-[#6B6B6B] text-sm mb-2 leading-7">
 							{plugin.description}
 						</p>
 					</div>
@@ -51,13 +51,15 @@ export const Plugin: React.FC<{
 							>
 								{__('Learn more', 'zakra')}
 							</a>
-							<a
-								className="text-[#7A7A7A] text-xs focus:outline-0 focus:shadow-none"
-								href={plugin.live_demo}
-								target="_blank"
-							>
-								{__('View Demo', 'zakra')}
-							</a>
+							{plugin.live_demo && (
+								<a
+									className="text-[#7A7A7A] text-xs focus:outline-0 focus:shadow-none"
+									href={plugin.live_demo}
+									target="_blank"
+								>
+									{__('View Demo', 'zakra')}
+								</a>
+							)}
 						</div>
 						<button
 							className="bg-[#2563EB] border-none text-[#FFFFFF] disabled:bg-[#ACACAC] disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer py-2 px-4 rounded"

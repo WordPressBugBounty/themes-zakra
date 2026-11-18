@@ -264,6 +264,10 @@ if ( ! function_exists( 'zakra_render_header_rows' ) ) {
 				do_action( 'zakra_before_header_top' );
 			}
 
+			if ( 'main' === $area ) {
+				do_action( 'zakra_header_builder_before_main_row', $device );
+			}
+
 			if ( apply_filters( 'zakra_disable_header_area', false, $area, $row, $builder ) ) {
 				continue;
 			}
