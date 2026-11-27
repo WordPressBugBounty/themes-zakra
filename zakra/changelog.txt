@@ -1,4 +1,7 @@
 == Changelog ==
+= Version 4.3.5 - 2026-11-27 =
+* Tweak - Updated the ThemeGrill SDK to 1.0.6.
+
 = Version 4.3.4 - 2026-11-18 =
 * Fix - Pages with the header cart crashed when the URL contained "wp-json/".
 * Fix - Fatal error on PHP 8 when a plugin loads the Customizer outside its normal flow.

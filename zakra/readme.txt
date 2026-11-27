@@ -2,11 +2,11 @@
 
 Contributors: themegrill
 Author: ThemeGrill
-Version: 4.3.4
+Version: 4.3.5
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires at least: 4.7
-Stable tag: 4.3.4
+Stable tag: 4.3.5
 
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
@@ -62,6 +62,9 @@ License: GNU GPL, Version 3, https://www.gnu.org/licenses/gpl-3.0.html
 Unless otherwise specified, all the theme files, scripts and images including the screenshot image are licensed under [GNU GPL] (http://www.gnu.org/licenses/gpl-3.0.txt), version 3 or later.
 
 == Changelog ==
+
+= Version 4.3.5 - 2026-11-27 =
+* Tweak - Updated the ThemeGrill SDK to 1.0.6.
 
 = Version 4.3.4 - 2026-11-18 =
 * Fix - Pages with the header cart crashed when the URL contained "wp-json/".
