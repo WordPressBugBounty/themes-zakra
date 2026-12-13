@@ -63,7 +63,7 @@ class Zakra_Contribution {
 	}
 
 	/**
-	 * Override the uninstall survey heading and option labels for this theme.
+	 * Override the uninstall survey heading for this theme.
 	 * Runs on 'init' after the SDK has loaded its defaults into Loader::$labels.
 	 */
 	public function customize_deactivation_labels() {
@@ -74,28 +74,6 @@ class Zakra_Contribution {
 		\ThemeGrillSDK\Loader::$labels['uninstall']['heading_theme'] = __(
 			'Why are you switching away from Zakra?',
 			'zakra'
-		);
-
-		\ThemeGrillSDK\Loader::$labels['uninstall']['options'] = array_merge(
-			\ThemeGrillSDK\Loader::$labels['uninstall']['options'],
-			array(
-				'id3' => array(
-					'title'       => __( 'I found a better theme', 'zakra' ),
-					'placeholder' => __( "What's the theme's name?", 'zakra' ),
-				),
-				'id4' => array(
-					'title'       => __( "I couldn't get the theme to look like the demo", 'zakra' ),
-					'placeholder' => __( 'What problem did you experience?', 'zakra' ),
-				),
-				'id5' => array(
-					'title'       => __( 'I no longer need it', 'zakra' ),
-					'placeholder' => __( 'If you could improve one thing, what would it be?', 'zakra' ),
-				),
-				'id6' => array(
-					'title'       => __( 'It has a compatibility issue with a plugin', 'zakra' ),
-					'placeholder' => __( 'What plugin caused the issue?', 'zakra' ),
-				),
-			)
 		);
 	}
 

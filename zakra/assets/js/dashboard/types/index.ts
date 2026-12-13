@@ -7,6 +7,7 @@ export type zakraLocalized = {
 	plugins: {
 		'everest-forms/everest-forms.php': 'active' | 'inactive' | 'not-installed';
 		'easy-mcp-ai/easy-mcp-ai.php': 'active' | 'inactive' | 'not-installed';
+		'mcp-adapter/mcp-adapter.php': 'active' | 'inactive' | 'not-installed';
 		'user-registration/user-registration.php':
 			| 'active'
 			| 'inactive'
@@ -54,6 +55,40 @@ export type zakraLocalized = {
 	popupEditUrl: string;
 	trackingEnabled?: boolean;
 	trackingNonce?: string;
+	ai: AiDashboardData;
+};
+
+export type AiAccess = 'off' | 'read' | 'change';
+
+export type AiSettings = {
+	enabled: boolean;
+	theme_settings: AiAccess;
+	content: AiAccess;
+	ask_before_live: boolean;
+};
+
+export type AiConnection = {
+	uuid: string;
+	name: string;
+	created: number;
+	last_used: number;
+};
+
+export type AiDashboardData = {
+	settings: AiSettings;
+	abilitiesApi: boolean;
+	wpVersion: string;
+	appPasswords: boolean;
+	serverEnabled: boolean;
+	permalinks: boolean;
+	pendingChange: string;
+	serverName: string;
+	siteName: string;
+	connections: AiConnection[];
+	urls: {
+		adapterServer: string;
+		permalinks: string;
+	};
 };
 
 export type EditorSettingsMap = {

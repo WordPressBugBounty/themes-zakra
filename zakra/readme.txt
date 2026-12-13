@@ -2,11 +2,11 @@
 
 Contributors: themegrill
 Author: ThemeGrill
-Version: 4.3.5
-Tested up to: 7.1
+Version: 4.3.7
+Tested up to: 7.2
 Requires PHP: 7.4
 Requires at least: 4.7
-Stable tag: 4.3.5
+Stable tag: 4.3.7
 
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
@@ -62,6 +62,15 @@ License: GNU GPL, Version 3, https://www.gnu.org/licenses/gpl-3.0.html
 Unless otherwise specified, all the theme files, scripts and images including the screenshot image are licensed under [GNU GPL] (http://www.gnu.org/licenses/gpl-3.0.txt), version 3 or later.
 
 == Changelog ==
+
+= Version 4.3.7 - 2026-12-13 =
+* Tweak - AI Assistant login now uses a standard Subscriber account instead of a custom user role.
+
+= Version 4.3.6 - 2026-12-10 =
+* Feature - AI Assistant to manage the theme with AI apps like Claude.
+* Fix - Other ThemeGrill plugins' deactivation popups showed Zakra's reasons.
+* Tweak - Updated the ThemeGrill SDK to 1.0.7.
+* Tweak - WordPress 7.2 compatibility.
 
 = Version 4.3.5 - 2026-11-27 =
 * Tweak - Updated the ThemeGrill SDK to 1.0.6.

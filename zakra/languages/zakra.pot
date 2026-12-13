@@ -7,7 +7,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language-Team: team@zakratheme.com\n"
-"POT-Creation-Date: 2026-11-27 10:37+0000\n"
+"POT-Creation-Date: 2026-12-13 11:23+0000\n"
 "Report-Msgid-Bugs-To: team@zakratheme.com\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
@@ -45,11 +45,11 @@ msgid "Comments are closed."
 msgstr ""
 
 #. translators: 1: Panel Title.
-#: functions.php:186
+#: functions.php:193
 msgid "Customizing ▶ %s"
 msgstr ""
 
-#: functions.php:187
+#: functions.php:194
 msgid "Customizing"
 msgstr ""
 
@@ -313,38 +313,6 @@ msgstr ""
 msgid "Why are you switching away from Zakra?"
 msgstr ""
 
-#: inc/admin/class-zakra-contribution.php:83
-msgid "I found a better theme"
-msgstr ""
-
-#: inc/admin/class-zakra-contribution.php:84
-msgid "What's the theme's name?"
-msgstr ""
-
-#: inc/admin/class-zakra-contribution.php:87
-msgid "I couldn't get the theme to look like the demo"
-msgstr ""
-
-#: inc/admin/class-zakra-contribution.php:88
-msgid "What problem did you experience?"
-msgstr ""
-
-#: inc/admin/class-zakra-contribution.php:91
-msgid "I no longer need it"
-msgstr ""
-
-#: inc/admin/class-zakra-contribution.php:92
-msgid "If you could improve one thing, what would it be?"
-msgstr ""
-
-#: inc/admin/class-zakra-contribution.php:95
-msgid "It has a compatibility issue with a plugin"
-msgstr ""
-
-#: inc/admin/class-zakra-contribution.php:96
-msgid "What plugin caused the issue?"
-msgstr ""
-
 #: inc/admin/class-zakra-dashboard.php:98, inc/admin/class-zakra-dashboard.php:99
 msgid "Demo Importer"
 msgstr ""
@@ -472,6 +440,352 @@ msgstr ""
 msgid "Plugin installation failed."
 msgstr ""
 
+#: inc/ai/class-zakra-ai-assistant.php:158
+msgid "Zakra theme"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:159
+msgid "Read and change Zakra theme settings, menus, widgets, pages and posts."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:218, inc/ai/class-zakra-ai-assistant.php:234
+msgid "Off"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:219
+msgid "Read"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:220
+msgid "Read & write"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:230
+msgid "Zakra AI Assistant"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:233
+msgid "AI Assistant"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:234
+msgid "On"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:237
+msgid "Theme settings"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:241
+msgid "Pages and posts"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:245
+msgid "MCP Adapter plugin"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:246, inc/customizer/options/header/primary-menu.php:172, inc/customizer/options/header-builder/primary-menu.php:132, inc/customizer/options/header-builder/quaternary-menu.php:45, inc/customizer/options/header-builder/secondary-menu.php:80, inc/customizer/options/header-builder/tertiary-menu.php:81
+msgid "Active"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:246
+msgid "Not active"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:249
+msgid "AI user"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:250
+msgid "Not created yet"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:253
+msgid "Connected apps"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-assistant.php:254, inc/helper/utils.php:438, inc/meta-boxes/class-zakra-meta-box-page-settings.php:368, inc/customizer/options/footer/footer-bar.php:127, inc/customizer/options/footer/footer-bar.php:210, inc/customizer/options/header/top-bar.php:90, inc/customizer/options/header/top-bar.php:155
+msgid "None"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-connect.php:123
+msgid "This login can only be used by an AI app through the MCP connection."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-connect.php:137
+msgid "This login only works for the MCP connection."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-connect.php:213
+msgid "Application passwords are turned off on this site. They need https, and a host or security plugin may also turn them off."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-connect.php:229
+msgid "AI app"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-connect.php:265
+msgid "Zakra AI"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:44
+msgid "post or page."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:54
+msgid "List pages or posts"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:55
+msgid "Lists posts or pages with their ID, title, status, dates and links. Can search by words and filter by status."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:85
+msgid "Get a page or post"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:86
+msgid "Returns one post or page with its title, status, excerpt and full content (block markup)."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:108
+msgid "Block markup or HTML."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:116
+msgid "Create a draft page or post"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:117
+msgid "Creates a new post or page. It is always saved as a draft for the site owner to review and publish."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:134
+msgid "Update a draft page or post"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:135
+msgid "Changes the title, content or excerpt of a post or page that is not published yet. Published items cannot be changed: create a new draft instead. Earlier versions stay in the revisions."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:301, inc/ai/class-zakra-ai-content.php:315
+msgid "This item is already published, so it cannot be changed. Create a new draft instead."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:305
+msgid "This item is scheduled, so it cannot be changed. Create a new draft instead."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:321
+msgid "Give a new title, content or excerpt."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:383
+msgid "This post is password protected, so it cannot be opened here."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:397
+msgid "This item is scheduled, so it cannot be opened here until it is published."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:400
+msgid "You are not allowed to use this item. Private posts and posts you cannot edit are off limits."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-content.php:415
+msgid "No post or page with that ID."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:43
+msgid "List menus"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:44
+msgid "Lists the site menus with their items (ID, title, link, type, parent and position) and the menu locations of the theme. To choose which menu shows in a location, change the theme setting nav_menu_locations[location]."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:56
+msgid "List widgets"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:57
+msgid "Lists the widget areas with the widgets in each (ID, type and settings), and the widget types that can be added."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:73
+msgid "Change a menu"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:74
+msgid "Adds, renames, moves or removes items in one menu. Get item IDs from the list menus ability. New items link to a page, post or category by ID, or to any URL with type custom. Changes go into the same Customizer changeset as theme settings, so they wait for the owner when they want to approve changes first."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:83
+msgid "Menu ID from the list menus ability."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:139
+msgid "Change widgets"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:140
+msgid "Changes widget settings, adds widgets to a widget area or removes them. Get widget IDs, types and setting names from the list widgets ability. Changes go into the same Customizer changeset as theme settings, so they wait for the owner when they want to approve changes first."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:236
+msgid "There is no menu with this ID. Use the list menus ability."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:274, inc/ai/class-zakra-ai-menus-widgets.php:323
+msgid "This item is not in the menu."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:297
+msgid "The parent must be another item in the same menu."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:302
+msgid "This would put the item under one of its own sub-items, which makes a loop. Move that sub-item first."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:288, inc/ai/class-zakra-ai-menus-widgets.php:547
+msgid "This URL type is not allowed. Use an http or https link."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:413
+msgid "Widgets cannot be changed on this site."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:422
+msgid "This widget is not in a widget area. Use the list widgets ability."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:431, inc/ai/class-zakra-ai-menus-widgets.php:452
+msgid "The widget refused these settings."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:444
+msgid "Unknown widget area or widget type. Use the list widgets ability."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:477
+msgid "This widget is not in a widget area."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:513
+msgid "This value is not allowed."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:542
+msgid "The parent must be an item already in this menu."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:558
+msgid "Menus can only link to a published page or post. Give its ID."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:555
+msgid "There is no category with this ID."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-menus-widgets.php:551
+msgid "A custom link needs a title and a URL."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:124
+msgid "List Zakra theme settings"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:125
+msgid "Lists Zakra Customizer settings, plus the site title, tagline, site icon, homepage settings and Additional CSS. With no input it returns the sections and how many settings each has. With a section ID or a search word it returns those settings with their ID, label, type, current value and default. Call it before changing a setting to get its exact ID and value format. Menus and widgets have their own abilities."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:134
+msgid "Customizer section ID from the section list."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:138
+msgid "Word to look for in setting IDs and labels, such as \"header\" or \"font\"."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:155
+msgid "Change Zakra theme settings"
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:156
+msgid "Changes Zakra Customizer settings, the site title, tagline, site icon, homepage settings and Additional CSS. Pass setting IDs and new values in the same format the list ability shows. When the site owner wants to approve changes first, they are saved as a Customizer draft and nothing goes live: give the owner the returned customize_url so they can check and publish it. The site title, tagline, site icon, homepage settings and Additional CSS always wait for the owner, and so does anything changed while a draft is waiting."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:165
+msgid "Map of setting ID to new value."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:273
+msgid "Not a Zakra theme setting. Use the list ability to find the right ID."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:322
+msgid "None of the given settings can be changed."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:377
+msgid "The changes are live."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:378
+msgid "Saved as a preview. Nothing is live yet. The site owner can open customize_url to check it and press Publish."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:398
+msgid "This setting needs an object in the same format as its current value."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:399
+msgid "This setting needs a single value, not an object."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:406
+msgid "This value is not allowed for this setting."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:427
+msgid "This value contains { } or ; which a style setting cannot hold."
+msgstr ""
+
+#. translators: %s: list of allowed values.
+#: inc/ai/class-zakra-ai-theme-settings.php:435
+msgid "This value is not one of the allowed options: %s."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:439
+msgid "This needs a colour such as #1d72b8, rgba(0, 0, 0, 0.5) or var(--cm-color-1)."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:443
+msgid "This needs true or false."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:447
+msgid "No page with that ID. Use the list pages ability."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:451
+msgid "No image with that ID in the media library."
+msgstr ""
+
+#. translators: %s: list of units.
+#: inc/ai/class-zakra-ai-theme-settings.php:468
+msgid "The unit must be one of: %s."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:474
+msgid "Each side must be a number."
+msgstr ""
+
+#: inc/ai/class-zakra-ai-theme-settings.php:479
+msgid "The size must be a number."
+msgstr ""
+
 #: inc/core/class-zakra-after-setup-theme.php:331, inc/meta-boxes/class-zakra-meta-box-page-settings.php:89, inc/customizer/panels-sections/panels-sections.php:97, inc/customizer/panels-sections/panels-sections.php:202, inc/customizer/options/header/primary-menu.php:8, inc/customizer/options/header-builder/header-builder.php:16, inc/customizer/options/header-builder/primary-menu.php:11
 msgid "Primary Menu"
 msgstr ""
@@ -551,10 +865,6 @@ msgstr ""
 
 #: inc/helper/utils.php:294, inc/helper/utils.php:294, inc/helper/utils.php:337, inc/helper/utils.php:337
 msgid "WordPress"
-msgstr ""
-
-#: inc/helper/utils.php:438, inc/meta-boxes/class-zakra-meta-box-page-settings.php:368, inc/customizer/options/footer/footer-bar.php:127, inc/customizer/options/footer/footer-bar.php:210, inc/customizer/options/header/top-bar.php:90, inc/customizer/options/header/top-bar.php:155
-msgid "None"
 msgstr ""
 
 #: inc/hooks/content.php:21
@@ -1712,10 +2022,6 @@ msgstr ""
 
 #: inc/customizer/options/header/primary-menu.php:96
 msgid "Active Style"
-msgstr ""
-
-#: inc/customizer/options/header/primary-menu.php:172, inc/customizer/options/header-builder/primary-menu.php:132, inc/customizer/options/header-builder/quaternary-menu.php:45, inc/customizer/options/header-builder/secondary-menu.php:80, inc/customizer/options/header-builder/tertiary-menu.php:81
-msgid "Active"
 msgstr ""
 
 #: inc/customizer/options/header/primary-menu.php:234, inc/customizer/options/header-builder/primary-menu.php:192, inc/customizer/options/header-builder/secondary-menu.php:139, inc/customizer/options/header-builder/tertiary-menu.php:140

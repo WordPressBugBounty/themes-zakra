@@ -164,6 +164,13 @@ require_once ZAKRA_PARENT_INC_DIR . '/class-zakra-svg-icons.php';
 // Starter content (Customizer / WordPress.org theme preview).
 require_once ZAKRA_PARENT_INC_DIR . '/class-zakra-starter-content.php';
 
+// AI Assistant.
+require_once ZAKRA_PARENT_INC_DIR . '/ai/class-zakra-ai-theme-settings.php';
+require_once ZAKRA_PARENT_INC_DIR . '/ai/class-zakra-ai-menus-widgets.php';
+require_once ZAKRA_PARENT_INC_DIR . '/ai/class-zakra-ai-content.php';
+require_once ZAKRA_PARENT_INC_DIR . '/ai/class-zakra-ai-assistant.php';
+require_once ZAKRA_PARENT_INC_DIR . '/ai/class-zakra-ai-connect.php';
+
 // Load customind.
 require_once ZAKRA_PARENT_INC_DIR . '/customizer/customind/init.php';
 

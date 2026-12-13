@@ -111,6 +111,7 @@ class Zakra_Admin {
 			'learning-management-system/lms.php',
 			'magazine-blocks/magazine-blocks.php',
 			'easy-mcp-ai/easy-mcp-ai.php',
+			'mcp-adapter/mcp-adapter.php',
 			'themegrill-demo-importer/themegrill-demo-importer.php',
 		);
 
@@ -157,6 +158,7 @@ class Zakra_Admin {
 					'ajaxUrl'              => admin_url( 'admin-ajax.php' ),
 					'trackingEnabled'      => 'yes' === get_option( 'zakra_logger_flag', 'no' ),
 					'trackingNonce'        => wp_create_nonce( 'zakra_tracking_nonce' ),
+					'ai'                   => Zakra_AI_Assistant::dashboard_data(),
 				),
 			)
 		);

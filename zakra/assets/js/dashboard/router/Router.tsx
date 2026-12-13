@@ -1,5 +1,6 @@
 import React from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
+import AiAssistant from '../screens/ai-assistant/AiAssistant';
 import Dashboard from '../screens/dashboard/Dashboard';
 import FreeVsPro from '../screens/free-vs-pro/FreeVsPro';
 import Help from '../screens/help/Help';
@@ -25,6 +26,7 @@ const Router: React.FC = () => {
 			<Route path="/" element={<Dashboard />} />
 			{/*<Route path="/settings" element={<Settings />} />*/}
 			<Route path="/demo-importer" element={<StarterTemplates />} />
+			<Route path="/ai-assistant" element={<AiAssistant />} />
 			<Route path="/products" element={<Products />} />
 			<Route path="/free-vs-pro" element={<FreeVsPro />} />
 			<Route path="/help" element={<Help />} />

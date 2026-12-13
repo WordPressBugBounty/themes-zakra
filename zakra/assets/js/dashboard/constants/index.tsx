@@ -40,6 +40,11 @@ export const ROUTES = [
 		enable: 'inactive' === localized.demoImporter ? true : false,
 	},
 	{
+		route: '/ai-assistant',
+		label: __('AI Assistant', 'zakra'),
+		enable: true,
+	},
+	{
 		route: '/products',
 		label: __('Products', 'zakra'),
 		enable: true,
